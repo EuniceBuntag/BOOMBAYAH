@@ -1,0 +1,9 @@
+.env
+storage/logs/*.log
+storage/weather-cache.json
+storage/last-reminder-run
+uploads/products/p-*
+!uploads/products/seed-*
+docs/screenshots/*.tmp
+.DS_Store
+Thumbs.db

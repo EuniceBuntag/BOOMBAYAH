@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><defs><clipPath id="c"><circle cx="48" cy="48" r="38"/></clipPath><path id="arc" d="M14 48a34 34 0 0 1 68 0"/></defs>
+<circle cx="48" cy="48" r="47" fill="#fff"/><circle cx="48" cy="48" r="44" fill="#0b2d55"/><circle cx="48" cy="48" r="38" fill="#f4f7fb"/>
+<g clip-path="url(#c)"><rect x="0" y="58" width="96" height="40" fill="#1d5fa3"/><path d="M8 60c6-4 12-4 18 0s12 4 18 0 12-4 18 0 12 4 18 0 12-4 18 0v6H8z" fill="#5aa0dc"/>
+<path d="M22 46c8-11 22-14 34-9 4 2 8 5 10 9-2 4-6 7-10 9-12 5-26 2-34-9z" fill="#0b2d55"/><path d="M22 46l-8-7v14z" fill="#0b2d55"/><circle cx="57" cy="44" r="2.2" fill="#fff"/>
+<path d="M36 40c3 4 3 9 0 12" stroke="#f5b82e" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M44 38c3 5 3 11 0 16" stroke="#f5b82e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<text font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="8.6" letter-spacing="1.4" fill="#fff"><textPath href="#arc" startOffset="50%" text-anchor="middle">ISDADIRETSO</textPath></text>
+<circle cx="13" cy="56" r="1.8" fill="#f5b82e"/><circle cx="83" cy="56" r="1.8" fill="#f5b82e"/></svg>

@@ -1,0 +1,8 @@
+# Optional pretty URLs: /isdadiretso/api/v1/products -> api/index.php
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^(.*)$ index.php/$1 [L,QSA]
+</IfModule>
+# Pass the Authorization header to PHP (needed for Bearer tokens on some Apache builds)
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
